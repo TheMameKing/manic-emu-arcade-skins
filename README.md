@@ -127,7 +127,7 @@ All art is original. No real arcade characters, logos or game artwork appear on 
 
 ## Starter Packs (Nightfall Purple)
 
-Not sure where to start? Each Starter Pack is one zip with every layout of a set in our flagship color, Nightfall Purple. They are copies of the same skins in the full sets, so nothing changes if you add a full set later.
+Not sure where to start? Each Starter Pack is one zip with every layout of a set in my flagship color, Nightfall Purple. They are copies of the same skins in the full sets, so nothing changes if you add a full set later.
 
 Packs: Original (14), Dynamic Island (14), Left-Handed (14), Tate (5), Tate D-Pad (5), iPad (20), D-Pad Original (12), D-Pad Dynamic Island (12), D-Pad Left-Handed (12), iPad D-Pad (18), Left-Handed Notch (14), Left-Handed Tate (5), iPad Tate (4), Left-Handed Notch D-Pad (12), Left-Handed D-Pad Tate (5), iPad Tate D-Pad (4), Left-Handed iPad (20), Left-Handed iPad D-Pad (18), Left-Handed iPad Tate (4), Left-Handed iPad Tate D-Pad (4)
 
@@ -455,6 +455,72 @@ It covers the **Original (notch)** style (Pro and Full Screen), the **Dynamic Is
 
 Each name comes as `... - Part 1.zip` and `... - Part 2.zip` (10 colorways each), plus `... - Part 3.zip` (Soft Light and Blackout). For left-handed Pac-Man style games with no buttons, see Tate D-Pad Only in the [Extras](#extras) section.
 
+
+# Flex Skins for Manic EMU
+
+Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only and the Genesis one has a D-pad only. These add the other one, plus more layouts and all 22 colorways.
+
+## How flex skins work
+
+1. Start a game with a Flex skin.
+2. Tap the **flex button** (the little disc with four arrows, next to the menu button). The layout editor opens.
+3. The bar at the top of the editor has, from left to right:
+   - **Screen**: move and resize the game screen.
+   - **Button**: move and resize the controls. Drag a control to move it and use its corner to resize it.
+   - **Circular arrow**: puts the buttons and the screen back to their default places.
+   - **Picture button**: sets a background photo (see below).
+   - **X**: exits the editor.
+4. Exit the editor. Your layout is saved for that system, so every flex skin on that system starts from your layout.
+
+Things worth knowing:
+
+- **The menu button is the hamburger icon** (three lines). The flex button is the four arrows. They sit side by side, and both can be moved like any other control.
+- **Controls can overlap a little**, and you can stack them partly on top of each other. Each one still works.
+- **You can shrink a control until it is barely visible** if it is in the way, and it still works. Shrink the buttons you don't use.
+- **Left-handed?** There is no separate left-handed version. Just move the controls where you want them.
+- **The whole control presses down**, well included. Flex skins draw each control as one piece, so you won't see the cap sink into the well like on the normal skins.
+- **You can use your own photo as the background.** Tap the picture button in the editor. The menu has:
+  - **Add a picture** for the way you are holding the device (portrait or landscape, one each).
+  - Three settings to choose how widely the picture applies: **all systems**, **this system only**, or **this game only**. The default is **this system**.
+  - **Remove background**.
+
+  Because the default is per system, all Flex skins on a system, including Manic's own, share the same background. That is the compromise that makes the background work with these skins 
+
+## What's in the release
+
+| System | Controls |
+|---|---|
+| **MAME / arcade** | 4 Button and 6 Button, each with a **joystick** or a **D-pad**. **Twin Stick** (two sticks, no buttons). **Tate** 4 Button (joystick or D-pad) and Tate Twin Stick, for vertical arcade games. |
+
+- **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
+- **Tate** skins have a tall game screen (3:4) so vertical arcade games fill it instead of sitting small in the middle.
+- Every skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins.
+
+## Which zip do I need?
+
+Zip names follow this pattern:
+
+`[Tate ][4-Button | 6-Button | Twin Stick] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
+
+Anything you leave out of the name is the default:
+
+| In the name | What it means |
+|---|---|
+| nothing after `Flex` | Joystick, 55% see-through, works on **iPhone and iPad** |
+| `D-Pad` | D-pad instead of a joystick |
+| `Solid` | Controls at full opacity. Easier to see if you have trouble with the dim ones. |
+| `Invisible` | Controls at 30%. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
+| `Tate` | Tall screen for vertical games |
+| `iPhone Only` or `iPad Only` | A one-device copy, see below |
+| `Part 1 / 2 / 3` | The 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout. |
+
+### One skin for iPhone and iPad, or one device only?
+
+The normal zips carry **both an iPhone and an iPad layout in the same skin**. Manic picks the right one for your device, so you grab one set and you are done.
+
+The `iPhone Only` and `iPad Only` zips are backups with a single layout, 55% opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
+
+
 ## Extras
 
 Special-purpose skins and extra styles that don't belong to the main sets. They're in the [Extras release](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/extras).
@@ -546,6 +612,7 @@ Plain (No Glow), Noir Mono, Synthwave Sunset, Rose Gold, Royal Blue, Vaporwave, 
 ## Known issues
 
 - 6 Button: Shadow Force 6 button is not confirmed, I can’t find a US version to test. 3 button works with world and Japan version
+- Flex skins draw each control as one piece, so buttons press down as a whole, well included.
 
 ## Game-specific notes
 
