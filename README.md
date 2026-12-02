@@ -458,7 +458,7 @@ Each name comes as `... - Part 1.zip` and `... - Part 2.zip` (10 colorways each)
 
 # Flex Skins for Manic EMU
 
-Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only. These add the other one, plus more layouts and all 22 colorways.
+Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only. These add the other one, plus more layouts and all 22 colorways. They can be found in the releases [1.12](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.12) for the standard screen and [1.13](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13) for the Tate version which both are the duo support releases. The non combined sets can be found in the [1.13-Singles](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13-Singles) release.
 
 ## How flex skins work
 
