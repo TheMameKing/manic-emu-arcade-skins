@@ -458,7 +458,7 @@ Each name comes as `... - Part 1.zip` and `... - Part 2.zip` (10 colorways each)
 
 # Flex Skins for Manic EMU
 
-Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only and the Genesis one has a D-pad only. These add the other one, plus more layouts and all 22 colorways.
+Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only. These add the other one, plus more layouts and all 22 colorways.
 
 ## How flex skins work
 
