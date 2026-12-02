@@ -129,7 +129,7 @@ All art is original. No real arcade characters, logos or game artwork appear on 
 
 Not sure where to start? Each Starter Pack is one zip with every layout of a set in my flagship color, Nightfall Purple. They are copies of the same skins in the full sets, so nothing changes if you add a full set later.
 
-Packs: Original (14), Dynamic Island (14), Left-Handed (14), Tate (5), Tate D-Pad (5), iPad (20), D-Pad Original (12), D-Pad Dynamic Island (12), D-Pad Left-Handed (12), iPad D-Pad (18), Left-Handed Notch (14), Left-Handed Tate (5), iPad Tate (4), Left-Handed Notch D-Pad (12), Left-Handed D-Pad Tate (5), iPad Tate D-Pad (4), Left-Handed iPad (20), Left-Handed iPad D-Pad (18), Left-Handed iPad Tate (4), Left-Handed iPad Tate D-Pad (4)
+Packs: Original (14), Dynamic Island (14), Left-Handed (14), Tate (5), Tate D-Pad (5), iPad (20), D-Pad Original (12), D-Pad Dynamic Island (12), D-Pad Left-Handed (12), iPad D-Pad (18), Left-Handed Notch (14), Left-Handed Tate (5), iPad Tate (4), Left-Handed Notch D-Pad (12), Left-Handed D-Pad Tate (5), iPad Tate D-Pad (4), Left-Handed iPad (20), Left-Handed iPad D-Pad (18), Left-Handed iPad Tate (4), Left-Handed iPad Tate D-Pad (4), Flex (15), Flex Tate (9)
 
 Download from the [Starter Packs release](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/Starter-Packs). 
 To install: follow the steps in [Installing from GitHub](#installing-from-github). Starter Packs are zips, so share the zip to Manic EMU and tap the zip on the ZIP File Handling screen so the red check mark is on before you tap Confirm.
