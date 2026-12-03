@@ -463,13 +463,9 @@ Manic EMU has its own flex skins built in, but each system only gets one control
 
 <img src="images/flex/before-after.png" width="260" alt="what you can do with flex">
 
-**2. Tate Flex**
+**2. 3:4 and 4:3 screens with customized Flex set-up control every button placement**
 
-<img src="images/flex/galaga.png" width="260" alt="Galaga with a customized flex set-up">
-
-**3. Standard screen with flex set-up.**
-
-<img src="images/flex/waku-waku-7.png" width="260" alt="Waku Waku 7 with a customized flex set-up">
+<img src="images/flex/galaga.png" width="260" alt="Galaga with a customized flex set-up"><img src="images/flex/waku-waku-7.png" width="260" alt="Waku Waku 7 with a customized flex Left-Hand set-up">
 
 ## How flex skins work
 
