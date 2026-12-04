@@ -32,6 +32,8 @@ Quick heads-up on the page layout and the 2.0.2 change:
 | **Flex iPhone and iPad in 1** | [1.12](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.12) | NA |
 | **Flex Tate iPhone and iPad in 1** | [1.13](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13) | NA |
 | **Flex seperated by device** | [1.13-Singles](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13-Singles) | NA |
+| **Left-Handed Flex 2 in 1** | [1.14](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.14) | NA |
+| **Left-Handed Tate Flex 2 in 1** | [1.15](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.15) | NA |
 
 
 Original-art controller skins for **MAME / arcade** games in Manic EMU. 14 layouts, 22 colorways each: **308 skins in 42 zip files** in the original set. There is also a separate **Dynamic Island set** for iPhone 14 Pro and later, a **Tate set** for vertical games, a **Left-Handed set** that mirrors the Dynamic Island and Tate layouts, and an **iPad set** (with an **iPad Tate set** for vertical games, an **iPad D-Pad set**, and left-handed versions of all of them), a **D-Pad set** (including a Tate D-Pad set and a Left-Handed D-Pad set), and **Starter Packs** with one zip per set (see below).
