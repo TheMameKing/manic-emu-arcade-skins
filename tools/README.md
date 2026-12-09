@@ -187,6 +187,8 @@ You can give it a folder, a zip, or a single skin file.
 | Get sharper pictures | `python contact_sheet_easy.py my_skins --width 900 --rows 2` |
 | Fit a big collection on fewer sheets | `python contact_sheet_easy.py my_skins --rows 200` |
 | See the touch areas and what each one sends | `python contact_sheet_easy.py my_skins --boxes` |
+| See only one device | `python contact_sheet_easy.py my_skins --device ipad` / `--device iphone` |
+
 
 <details>
 <summary><b>Show me what boxes does</b></summary>
@@ -211,6 +213,8 @@ Sheet showing touch areas
 | `--mode` | `edgeToEdge` or `standard`. Which layout to draw when a skin has both. | `edgeToEdge` |
 | `--boxes` | Outlines every touch area and labels it with its input. Very useful for Delta skins, where the buttons are painted into the background. | off |
 | `--compact` | Leaves out empty slots, so each row shows only the colourways that exist for that layout. Turns on automatically when you use `--colours all`. | On by default. Off when you name specific colours. |
+| `--device` | Picks one device to show if there is a iPhone and iPad in the same skin, default is iphone. To change devices it picks use `--device ipad` or `--device iphone` | `iphone` |
+
 
 Tip: if a colour name isn't found, the script lists the colour names it did find.
 
