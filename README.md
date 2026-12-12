@@ -500,7 +500,7 @@ Things worth knowing:
 | **MAME / arcade** | 4 Button and 6 Button, each with a **joystick** or a **D-pad**. **Twin Stick** (two sticks, no buttons). **Tate** 4 Button (joystick or D-pad) and Tate Twin Stick, for vertical arcade games. |
 
 - **6-Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
-- **4-Button has button 1 to 4 on MAME, in the same order as the normal arcade skins, it just has 4 buttons instead of 6.
+- **4-Button** has button 1 to 4 on MAME, in the same order as the normal arcade skins, it just has 4 buttons instead of 6.
 - **Tate** skins have a tall game screen (3:4) so vertical arcade games fill it instead of sitting small in the middle.
 - Every skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins.
 
@@ -508,7 +508,7 @@ Things worth knowing:
 
 Zip names follow this pattern:
 
-`[Tate ][4-Button | 6-Button | Twin Stick] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
+`[Tate][4-Button | 6-Button | Twin Stick] Flex [D-Pad] [Solid | Invisible] [iPhone Only | iPad Only] Zip - Part [1, 2 or 3]`
 
 Anything you leave out of the name is the default:
 
