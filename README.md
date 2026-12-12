@@ -24,11 +24,11 @@ Quick heads-up on the page layout and the 2.0.2 change:
 | **Left-Handed D-Pad set (Dynamic Island & Tate D-Pad)** | [v1.6](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.6) | [Legacy-v1.6](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/Legacy-v1.6) |
 | **Extras** | [Extras](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/extras) |[Legacy-Extras](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/Legacy-Extras) |
 | **Starter Packs** | [Starter-Pack](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/Starter-Packs) | [Legacy-Starter-Pack](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/Legacy-Starter-Packs) |
-| **iPad Tate (Joystick & D-Pad)** | [v1.7](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.7) | N/A |
-| **iPad D-Pad** | [v1.8](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.8) | N/A | 
-| **Left-Handed Notch (D-Pad & Joystick)** | [v1.9](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.9) | N/A |
-| **Left-Handed iPad (Joystick, Twin Stick & Tate)** | [v1.10](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.10) | N/A |
-| **Left-Handed iPad D-Pad (D-Pad & Tate D-Pad)** | [v1.11](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.11) | N/A |
+| **iPad Tate (Joystick & D-Pad)** | [v1.7](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.7) | NA |
+| **iPad D-Pad** | [v1.8](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.8) | NA | 
+| **Left-Handed Notch (D-Pad & Joystick)** | [v1.9](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.9) | NA |
+| **Left-Handed iPad (Joystick, Twin Stick & Tate)** | [v1.10](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.10) | NA |
+| **Left-Handed iPad D-Pad (D-Pad & Tate D-Pad)** | [v1.11](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.11) | NA |
 | **Flex iPhone and iPad in 1** | [1.12](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.12) | NA |
 | **Flex Tate iPhone and iPad in 1** | [1.13](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13) | NA |
 | **Flex seperated by device** | [1.13-Singles](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13-Singles) | NA |
@@ -36,7 +36,7 @@ Quick heads-up on the page layout and the 2.0.2 change:
 | **Left-Handed Tate Flex 2 in 1** | [1.15](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.15) | NA |
 
 
-Original-art controller skins for **MAME / arcade** games in Manic EMU. 14 layouts, 22 colorways each: **308 skins in 42 zip files** in the original set. There is also a separate **Dynamic Island set** for iPhone 14 Pro and later, a **Tate set** for vertical games, a **Left-Handed set** that mirrors the Dynamic Island and Tate layouts, and an **iPad set** (with an **iPad Tate set** for vertical games, an **iPad D-Pad set**, and left-handed versions of all of them), a **D-Pad set** (including a Tate D-Pad set and a Left-Handed D-Pad set), and **Starter Packs** with one zip per set (see below).
+Original-art controller skins for **MAME / arcade** games in Manic EMU, the gameplay shots are for live examples, only the controller comes in the zips. 14 layouts, 22 colorways each: **308 skins in 42 zip files** in the original set. There is also a separate **Dynamic Island set** for iPhone 14 Pro and later, a **Tate set** for vertical games, a **Left-Handed set** that mirrors the Dynamic Island and Tate layouts, and an **iPad set** (with an **iPad Tate set** for vertical games, an **iPad D-Pad set**, and left-handed versions of all of them), a **D-Pad set** (including a Tate D-Pad set and a Left-Handed D-Pad set), and **Starter Packs** with one zip per set (see below).
 
 All art is original. No real arcade characters, logos or game artwork appear on any skin.
 
@@ -130,7 +130,7 @@ All art is original. No real arcade characters, logos or game artwork appear on 
 
 Not sure where to start? Each Starter Pack is one zip with every layout of a set in my flagship color, Nightfall Purple. They are copies of the same skins in the full sets, so nothing changes if you add a full set later.
 
-Packs: Original (14), Dynamic Island (14), Left-Handed (14), Tate (5), Tate D-Pad (5), iPad (20), D-Pad Original (12), D-Pad Dynamic Island (12), D-Pad Left-Handed (12), iPad D-Pad (18), Left-Handed Notch (14), Left-Handed Tate (5), iPad Tate (4), Left-Handed Notch D-Pad (12), Left-Handed D-Pad Tate (5), iPad Tate D-Pad (4), Left-Handed iPad (20), Left-Handed iPad D-Pad (18), Left-Handed iPad Tate (4), Left-Handed iPad Tate D-Pad (4), Flex (15), Flex Tate (9)
+Packs: Original (14), Dynamic Island (14), Left-Handed (14), Tate (5), Tate D-Pad (5), iPad (20), D-Pad Original (12), D-Pad Dynamic Island (12), D-Pad Left-Handed (12), iPad D-Pad (18), Left-Handed Notch (14), Left-Handed Tate (5), iPad Tate (4), Left-Handed Notch D-Pad (12), Left-Handed D-Pad Tate (5), iPad Tate D-Pad (4), Left-Handed iPad (20), Left-Handed iPad D-Pad (18), Left-Handed iPad Tate (4), Left-Handed iPad Tate D-Pad (4), Flex (15), Flex Tate (9), Left-handed Flex (15), Left-Handed Flex Tate (9)
 
 Download from the [Starter Packs release](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/Starter-Packs). 
 To install: follow the steps in [Installing from GitHub](#installing-from-github). Starter Packs are zips, so share the zip to Manic EMU and tap the zip on the ZIP File Handling screen so the red check mark is on before you tap Confirm.
@@ -459,7 +459,7 @@ Each name comes as `... - Part 1.zip` and `... - Part 2.zip` (10 colorways each)
 
 # Flex Skins for Manic EMU
 
-Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only. These add the other one, plus more layouts and all 22 colorways. They can be found in the releases [1.12](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.12) for the standard screen and [1.13](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13) for the Tate version which both are the duo support releases. The non combined sets can be found in the [1.13-Singles](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13-Singles) release.
+Manic EMU has its own flex skins built in, but each system only gets one control style: the MAME one has a joystick only. These add the other one, plus more layouts and all 22 colorways. They can be found in the releases [1.12](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.12) for the standard screen and [1.13](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13) for the Tate version which both are the dual support releases. The non combined sets can be found in the [1.13-Singles](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13-Singles) release.
 
 **1. before and after.**
 
@@ -486,7 +486,6 @@ Things worth knowing:
 - **The menu button is the hamburger icon** (three lines). The flex button is the four arrows. They sit side by side, and both can be moved like any other control.
 - **Controls can overlap a little**, and you can stack them partly on top of each other. Each one still works.
 - **You can shrink a control until it is barely visible** if it is in the way, and it still works. Shrink the buttons you don't use.
-- **Left-handed?** There is no separate left-handed version. Just move the controls where you want them.
 - **The whole control presses down**, well included. Flex skins draw each control as one piece, so you won't see the cap sink into the well like on the normal skins.
 - **You can use your own photo as the background.** Tap the picture button in the editor. The menu has:
   - **Add a picture** for the way you are holding the device (portrait or landscape, one each).
@@ -500,7 +499,8 @@ Things worth knowing:
 |---|---|
 | **MAME / arcade** | 4 Button and 6 Button, each with a **joystick** or a **D-pad**. **Twin Stick** (two sticks, no buttons). **Tate** 4 Button (joystick or D-pad) and Tate Twin Stick, for vertical arcade games. |
 
-- **6 Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, and **X Y Z over A B C** on Genesis, like a real 6-button pad. A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
+- **6-Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
+- **4-Button has button 1 to 4 on MAME, in the same order as the normal arcade skins, it just has 4 buttons instead of 6.
 - **Tate** skins have a tall game screen (3:4) so vertical arcade games fill it instead of sitting small in the middle.
 - Every skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins.
 
@@ -514,10 +514,10 @@ Anything you leave out of the name is the default:
 
 | In the name | What it means |
 |---|---|
-| nothing after `Flex` | Joystick, 55% see-through, works on **iPhone and iPad** |
+| nothing after `Flex` | Joystick, Alpha .55 (55% opaque), works on **iPhone and iPad** |
 | `D-Pad` | D-pad instead of a joystick |
-| `Solid` | Controls at full opacity. Easier to see if you have trouble with the dim ones. |
-| `Invisible` | Controls at 30%. Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
+| `Solid` | Controls at Alpha 1 (100% opacity). Easier to see if you have trouble with the dim ones. |
+| `Invisible` | Controls at Alpha .30 (30% opacity). Faint but still there, for a clear picture. The menu and flex buttons stay easy to find. |
 | `Tate` | Tall screen for vertical games |
 | `iPhone Only` or `iPad Only` | A one-device copy, see below |
 | `Part 1 / 2 / 3` | The 22 colorways are split across three zips (10, 10 and 2). Grab all parts for the full set. Part 3 has Soft Light and Blackout. |
