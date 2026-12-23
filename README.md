@@ -3,7 +3,7 @@
 Quick heads-up on the page layout and the 2.0.2 change:
 
 - Want a console skin head to [Console](https://github.com/TheMameKing/manic-emu-console-skins)
-- Using Manic EMU 2.0.2 or newer? Use the regular releases [v1.0 to v1.15](https://github.com/TheMameKing/manic-emu-arcade-skins/releases?page=2), the ones without “Legacy” in the name.
+- Using Manic EMU 2.0.2 or newer? Use the regular releases [v1.0 to v1.16](https://github.com/TheMameKing/manic-emu-arcade-skins/releases?page=2), the ones without “Legacy” in the name.
 - Using Manic EMU 2.0.1 or earlier (for example a sideloaded copy)? Use the Legacy releases. They’re the old sets, unchanged.
 - What changed: only the button numbering. Manic 2.0.2 changed the button inputs, so I patched every set to match. In the updated sets the buttons now read 1, 2, 3 on the top row and 4, 5, 6 below, left to right (right to left on the left-handed sets). The Legacy sets use the old numbering, which is laid out differently and can vary by game. Using the wrong set for your version gives scrambled inputs.
 - Tekken-Rival Fix is retired. With the new numbering, the regular 4 Button works for Tekken and Rival Schools in my testing. The old Tekken-Rival Fix skins are still in the Legacy releases for 2.0.1.
@@ -34,7 +34,7 @@ Quick heads-up on the page layout and the 2.0.2 change:
 | **Flex seperated by device** | [1.13-Singles](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.13-Singles) | NA |
 | **Left-Handed Flex 2 in 1** | [1.14](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.14) | NA |
 | **Left-Handed Tate Flex 2 in 1** | [1.15](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.15) | NA |
-
+| **Arrows Flex (6 Button, right- and left-handed, iPhone and iPad in 1)** | [1.16](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.16) | NA |
 
 Original-art controller skins for **MAME / arcade** games in Manic EMU, the gameplay shots are for live examples, only the controller comes in the zips. 14 layouts, 22 colorways each: **308 skins in 42 zip files** in the original set. There is also a separate **Dynamic Island set** for iPhone 14 Pro and later, a **Tate set** for vertical games, a **Left-Handed set** that mirrors the Dynamic Island and Tate layouts, and an **iPad set** (with an **iPad Tate set** for vertical games, an **iPad D-Pad set**, and left-handed versions of all of them), a **D-Pad set** (including a Tate D-Pad set and a Left-Handed D-Pad set), and **Starter Packs** with one zip per set (see below).
 
@@ -130,7 +130,7 @@ All art is original. No real arcade characters, logos or game artwork appear on 
 
 Not sure where to start? Each Starter Pack is one zip with every layout of a set in my flagship color, Nightfall Purple. They are copies of the same skins in the full sets, so nothing changes if you add a full set later.
 
-Packs: Original (14), Dynamic Island (14), Left-Handed (14), Tate (5), Tate D-Pad (5), iPad (20), D-Pad Original (12), D-Pad Dynamic Island (12), D-Pad Left-Handed (12), iPad D-Pad (18), Left-Handed Notch (14), Left-Handed Tate (5), iPad Tate (4), Left-Handed Notch D-Pad (12), Left-Handed D-Pad Tate (5), iPad Tate D-Pad (4), Left-Handed iPad (20), Left-Handed iPad D-Pad (18), Left-Handed iPad Tate (4), Left-Handed iPad Tate D-Pad (4), Flex (15), Flex Tate (9), Left-handed Flex (15), Left-Handed Flex Tate (9)
+Packs: Original (14), Dynamic Island (14), Left-Handed (14), Tate (5), Tate D-Pad (5), iPad (20), D-Pad Original (12), D-Pad Dynamic Island (12), D-Pad Left-Handed (12), iPad D-Pad (18), Left-Handed Notch (14), Left-Handed Tate (5), iPad Tate (4), Left-Handed Notch D-Pad (12), Left-Handed D-Pad Tate (5), iPad Tate D-Pad (4), Left-Handed iPad (20), Left-Handed iPad D-Pad (18), Left-Handed iPad Tate (4), Left-Handed iPad Tate D-Pad (4), Flex (18), Flex Tate (9), Left-handed Flex (18), Left-Handed Flex Tate (9)
 
 Download from the [Starter Packs release](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/Starter-Packs). 
 To install: follow the steps in [Installing from GitHub](#installing-from-github). Starter Packs are zips, so share the zip to Manic EMU and tap the zip on the ZIP File Handling screen so the red check mark is on before you tap Confirm.
@@ -498,11 +498,13 @@ Things worth knowing:
 | System | Controls |
 |---|---|
 | **MAME / arcade** | 4 Button and 6 Button, each with a **joystick** or a **D-pad**. **Twin Stick** (two sticks, no buttons). **Tate** 4 Button (joystick or D-pad) and Tate Twin Stick, for vertical arcade games. |
+| **MAME / arcade Arrows** | 6 Button only, with **four separate arrow buttons** instead of a joystick or D-pad. Right- and left-handed. See the [Arrows flex set](#arrows-flex-set). |
 
 - **6-Button** has Button 1 to 6 on MAME, in the same order as the normal arcade skins, A 6 Button skin covers a 3 or 4 button game too: just shrink the ones you don't need.
 - **4-Button** has button 1 to 4 on MAME, in the same order as the normal arcade skins, it just has 4 buttons instead of 6.
 - **Tate** skins have a tall game screen (3:4) so vertical arcade games fill it instead of sitting small in the middle.
 - Every skin has the Start button, the big Insert Coin button, and the Save / Load / Fast-Forward buttons, like the other skins.
+- **Totals:** each hand is 594 skins in 81 zips (Arrows included), so the right-handed and left-handed sets together are 1,188 skins in 162 zips. That doesn't count the one-device backups
 
 ## Which zip do I need?
 
@@ -528,6 +530,30 @@ The normal zips carry **both an iPhone and an iPad layout in the same skin**. Ma
 
 The `iPhone Only` and `iPad Only` zips are backups with a single layout, 55% opacity only. Use one if the combined skin ever misbehaves on your device. **Do not use an `iPhone Only` skin on an iPad.** An iPhone-only skin runs in an iPhone-sized area on the iPad, and a control moved outside that area can't be tapped.
 
+## Arrows flex set
+
+A **6 Button** flex set with **four separate arrow buttons** in place of the joystick. Tap the flex button (the little disc with four arrows) to open the layout editor and move and resize any control, like the other flex skins. The arrows start in a diamond where the joystick would be. Download them from the [v1.16 release](https://github.com/TheMameKing/manic-emu-arcade-skins/releases/tag/v1.16).
+
+- **Hitbox style, without being locked into a layout.** Put the arrows close together and they overlap, so you can press two at once for corner jumps. Spread them apart and you can't hit an unwanted diagonal by accident.
+- They send the same directions as the normal flex stick, so every game plays the same as with the other flex skins.
+- Controls: the four arrows, six buttons (1 to 6), Coin, Start, FF, Load and Save, plus Menu and Flex.
+- **Right-handed and left-handed** are both included. Left-handed puts the arrows on the right and the buttons on the left.
+- **6 Button only.** Games with fewer buttons just ignore the ones they don't use, and you can shrink those. Want a 4 Button version? [Open an issue](../../issues) and ask.
+- **Vertical games (Tate):** there is no Tate Arrows set. Use the standard Arrows skin and stretch the game screen in the flex editor.
+- 22 colorways x 3 opacities x 2 hands = **132 skins in 18 zips**. Every skin has an iPhone and an iPad layout in the same file.
+
+| Zip | What it is |
+|---|---|
+| `6-Button Flex Arrows Zip - Part 1 / 2 / 3` | Right-handed, 55% opacity (the default) |
+| `6-Button Flex Arrows Solid Zip - Part 1 / 2 / 3` | Right-handed, full opacity |
+| `6-Button Flex Arrows Invisible Zip - Part 1 / 2 / 3` | Right-handed, 30% |
+| `6-Button Flex Arrows Left-Handed Zip - Part 1 / 2 / 3` | Left-handed, 55% opacity (the default) |
+| `6-Button Flex Arrows Left-Handed Solid Zip - Part 1 / 2 / 3` | Left-handed, full opacity |
+| `6-Button Flex Arrows Left-Handed Invisible Zip - Part 1 / 2 / 3` | Left-handed, 30% |
+
+Each set comes in three parts (10, 10 and 2 colorways). Part 3 has Soft Light and Blackout. If you update a skin you already have, delete the old one in Manic first, because Manic won't replace an installed skin.
+
+Tested on an iPhone XR and an iPad mini (5th generation) with Manic EMU 2.1.0.
 
 ## Extras
 
