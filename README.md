@@ -1,7 +1,7 @@
 # Arcade Skins for Manic EMU
 
 Quick heads-up on the page layout and the 2.0.2 change:
-
+- The pictures on here for some reason have trouble loading on mobile, i tried to figure out why but i haven't yet. If you need to see the pictures check the page on a computer. I'm going to keep looking into it.
 - Want a console skin head to [Console](https://github.com/TheMameKing/manic-emu-console-skins)
 - Using Manic EMU 2.0.2 or newer? Use the regular releases [v1.0 to v1.16](https://github.com/TheMameKing/manic-emu-arcade-skins/releases?page=2), the ones without “Legacy” in the name.
 - Using Manic EMU 2.0.1 or earlier (for example a sideloaded copy)? Use the Legacy releases. They’re the old sets, unchanged.
@@ -10,6 +10,7 @@ Quick heads-up on the page layout and the 2.0.2 change:
 - Twin Stick skins work on both versions. In my testing they play the same, and the Legacy copies are identical.
 - iPad skins: All iPad sets work on both Manic EMU versions, with one exception: the iPad Street Fighter set uses a special button order and is only compatible with the Legacy mapping. iPad users should use the regular releases for all other layouts.
 - Use the table below to find the correct downloads for your version of Manic EMU
+
 
  **⬇ Download the skins from the table below ⬇**
 
