@@ -1,7 +1,7 @@
 # Arcade Skins for Manic EMU
 
 Quick heads-up on the page layout and the 2.0.2 change:
-- The pictures on here for some reason have trouble loading on mobile, i tried to figure out why but i haven't yet. If you need to see the pictures check the page on a computer. I'm going to keep looking into it.
+- Images may not load on some mobile browsers. If you see broken pictures, try Safari or view the page on a computer.
 - Want a console skin head to [Console](https://github.com/TheMameKing/manic-emu-console-skins)
 - Using Manic EMU 2.0.2 or newer? Use the regular releases [v1.0 to v1.16](https://github.com/TheMameKing/manic-emu-arcade-skins/releases?page=2), the ones without “Legacy” in the name.
 - Using Manic EMU 2.0.1 or earlier (for example a sideloaded copy)? Use the Legacy releases. They’re the old sets, unchanged.
